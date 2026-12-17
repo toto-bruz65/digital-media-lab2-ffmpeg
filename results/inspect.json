@@ -1,0 +1,27 @@
+{
+    "streams": [
+        {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "duration": "596.458333",
+            "bit_rate": "9282573",
+            "nb_frames": "14315",
+            "side_data_list": [
+                {
+
+                }
+            ]
+        }
+    ],
+    "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "596.461667",
+        "size": "725106140",
+        "bit_rate": "9725434"
+    }
+}

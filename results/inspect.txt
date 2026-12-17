@@ -1,0 +1,39 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'source/big_buck_bunny_1080p_h264.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 537199360
+    compatible_brands: qt  
+    creation_time   : 2008-05-27T18:40:35.000000Z
+    com.apple.quicktime.player.movie.audio.gain: 1.000000
+    com.apple.quicktime.player.movie.audio.treble: 0.000000
+    com.apple.quicktime.player.movie.audio.bass: 0.000000
+    com.apple.quicktime.player.movie.audio.balance: 0.000000
+    com.apple.quicktime.player.movie.audio.pitchshift: 0.000000
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0.000000
+    com.apple.quicktime.player.movie.visual.color: 1.000000
+    com.apple.quicktime.player.movie.visual.tint: 0.000000
+    com.apple.quicktime.player.movie.visual.contrast: 1.000000
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+    timecode        : 00:00:00:00
+  Duration: 00:09:56.46, start: 0.000000, bitrate: 9725 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 9282 kb/s, 24 fps, 24 tbr, 2400 tbn (default)
+    Metadata:
+      creation_time   : 2008-05-27T18:40:35.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : appl
+      encoder         : H.264
+    Side data:
+      Display Matrix: rotation of -0.00 degrees
+  Stream #0:1[0x2](eng): Data: none (tmcd / 0x64636D74) (default)
+    Metadata:
+      creation_time   : 2008-05-27T18:40:35.000000Z
+      handler_name    : Time Code Media Handler
+      timecode        : 00:00:00:00
+  Stream #0:2[0x3](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, 5.1, fltp, 437 kb/s (default)
+    Metadata:
+      creation_time   : 2008-05-27T18:40:35.000000Z
+      handler_name    : Apple Sound Media Handler
+      vendor_id       : [0][0][0][0]
+Unsupported codec with id 0 for input stream 1
